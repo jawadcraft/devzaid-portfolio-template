@@ -34,3 +34,13 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# --- standard ignores ---
+node_modules/
+dist/
+out/
+.next/
+.env
+*.log
+.playwright-mcp/
+.git__nested_bak/

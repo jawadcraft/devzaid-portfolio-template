@@ -3,6 +3,14 @@
   "version": "1.0.0",
   "private": true,
   "description": "Zaid Ali - independent design engineer. An editorial portfolio built with Next.js, TypeScript and Tailwind CSS.",
+  "homepage": "https://devzaid.jawadiftikhar.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jawadcraft/devzaid-portfolio-template.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jawadcraft/devzaid-portfolio-template/issues"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -12,7 +20,8 @@
     "typecheck": "tsc --noEmit",
     "assets": "node scripts/generate-assets.mjs",
     "resume": "node scripts/generate-resume.mjs",
-    "variants": "node scripts/generate-image-variants.mjs"
+    "variants": "node scripts/generate-image-variants.mjs",
+    "qa": "node scripts/qa.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.12",

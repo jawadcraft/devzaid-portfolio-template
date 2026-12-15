@@ -1,12 +1,15 @@
 # Devzaid Portfolio — Free Next.js Portfolio Template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/devzaid-portfolio-template/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/devzaid-portfolio-template).
+
 A premium, editorial portfolio website template for designers and developers, built with Next.js App Router, TypeScript, Tailwind CSS and selective Framer Motion interactions. It is free to download and adapt under the MIT licence — and it is the same site you are looking at, not a stripped-back demo.
 
 > **Free portfolio website template:** clone it, download the ZIP, replace the sample content and publish your own portfolio. The README, central data files and content checklist are designed to make that straightforward.
 
 **Live demo:** [devzaid.jawadiftikhar.com](https://devzaid.jawadiftikhar.com/)  
 **Pages URL:** [jawadcraft.github.io/devzaid-portfolio-template](https://jawadcraft.github.io/devzaid-portfolio-template/)  
-**Download:** [github.com/jawadcraft/devzaid-portfolio-template/archive/refs/heads/main.zip](https://github.com/jawadcraft/devzaid-portfolio-template/archive/refs/heads/main.zip)  
+**Download:** [github.com/jawadcraft/devzaid-portfolio-template/archive/refs/heads/main.zip](https://github.com/jawadcraft/devzaid-portfolio-template)  
 **Repository:** [github.com/jawadcraft/devzaid-portfolio-template](https://github.com/jawadcraft/devzaid-portfolio-template)  
 **Built by:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
 
