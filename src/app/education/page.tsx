@@ -10,10 +10,10 @@ import { ogImage } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Education & certifications",
   description:
-    "Academic background, professional development and credentials — from a BA in Interaction Design in Lisbon to accessibility, design systems and motion certifications.",
+    "Academic background, professional development and credentials — from a BA in Interaction Design in Lahore to accessibility, design systems and motion certifications.",
   alternates: { canonical: "/education" },
   openGraph: {
-    title: "Education & certifications — Elias Caelum",
+    title: "Education & certifications — Zaid Ali",
     description:
       "The formal training behind the practice: interaction design, typography, accessibility and design systems.",
     url: "/education",
@@ -37,7 +37,7 @@ export default function EducationPage() {
         meta={[
           { label: "Degree", value: "BA (Hons) Interaction Design" },
           { label: "Graduated", value: "2016, First Class Honours" },
-          { label: "Exchange", value: "Werkplaats Typografie, 2015" },
+          { label: "Exchange", value: "Indus Institute of Visual Communication, 2015" },
           { label: "Credentials", value: `${certifications.length} & counting` },
         ]}
       />

@@ -93,7 +93,7 @@ export const projects: Project[] = [
       },
     ],
     seoDescription:
-      "Meridian is a wealth intelligence platform designed to make complex portfolios legible at a glance. A product design and design engineering case study by Elias Caelum.",
+      "Meridian is a wealth intelligence platform designed to make complex portfolios legible at a glance. A product design and design engineering case study by Zaid Ali.",
   },
   {
     slug: "terra",
@@ -179,7 +179,7 @@ export const projects: Project[] = [
       },
     ],
     seoDescription:
-      "Terra Collective is a brand and digital experience for regenerative travel — a case study in editorial design and self-managed storytelling by Elias Caelum.",
+      "Terra Collective is a brand and digital experience for regenerative travel — a case study in editorial design and self-managed storytelling by Zaid Ali.",
   },
   {
     slug: "motive",
@@ -265,7 +265,7 @@ export const projects: Project[] = [
       },
     ],
     seoDescription:
-      "Motive is an electric fleet operations product redesigned around dispatchers and drivers. A mobile product design case study by Elias Caelum.",
+      "Motive is an electric fleet operations product redesigned around dispatchers and drivers. A mobile product design case study by Zaid Ali.",
   },
   {
     slug: "forma",
@@ -280,7 +280,7 @@ export const projects: Project[] = [
     categories: ["Web", "Brand"],
     featured: true,
     summary:
-      "A digital monograph for a Lisbon architecture studio — built with the same restraint, proportion and material honesty as their buildings.",
+      "A digital monograph for a Lahore architecture studio — built with the same restraint, proportion and material honesty as their buildings.",
     intro:
       "Forma has spent twenty years making buildings that do more with less. Their website did the opposite. We were asked for a platform that could hold two decades of work, make new commissions feel inevitable and still feel unmistakably like the studio.",
     cover: {
@@ -351,7 +351,7 @@ export const projects: Project[] = [
       },
     ],
     seoDescription:
-      "Forma is a digital monograph and identity for a Lisbon architecture studio. An editorial web design and development case study by Elias Caelum.",
+      "Forma is a digital monograph and identity for a Lahore architecture studio. An editorial web design and development case study by Zaid Ali.",
   },
   {
     slug: "aster",
@@ -437,7 +437,7 @@ export const projects: Project[] = [
       },
     ],
     seoDescription:
-      "Aster is a calmer digital health companion for long-term conditions. A mobile product design case study by Elias Caelum.",
+      "Aster is a calmer digital health companion for long-term conditions. A mobile product design case study by Zaid Ali.",
   },
   {
     slug: "nocturne",
@@ -523,7 +523,7 @@ export const projects: Project[] = [
       },
     ],
     seoDescription:
-      "Nocturne is a complete brand identity and digital listening room for an independent record label. A brand and web case study by Elias Caelum.",
+      "Nocturne is a complete brand identity and digital listening room for an independent record label. A brand and web case study by Zaid Ali.",
   },
 ];
 

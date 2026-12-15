@@ -17,13 +17,13 @@ import { ogImage } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Résumé",
   description:
-    "The one-page professional résumé of Elias Caelum — design engineer and creative developer in Lisbon. Download the A4 PDF or print the page exactly as it appears.",
+    "The one-page professional résumé of Zaid Ali — design engineer and creative developer in Lahore. Download the A4 PDF or print the page exactly as it appears.",
   alternates: { canonical: "/resume" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Résumé — Elias Caelum",
+    title: "Résumé — Zaid Ali",
     description:
-      "The one-page professional résumé of design engineer and creative developer Elias Caelum.",
+      "The one-page professional résumé of design engineer and creative developer Zaid Ali.",
     url: "/resume",
     images: [ogImage],
   },
@@ -62,7 +62,7 @@ const skillGroups = [
 ];
 
 const languages = [
-  { name: "Portuguese", level: "Native" },
+  { name: "Pakistani", level: "Native" },
   { name: "English", level: "Fluent" },
   { name: "Spanish", level: "Conversational" },
 ];
@@ -86,7 +86,7 @@ export default function ResumePage() {
             { label: "Updated", value: siteConfig.legal.lastUpdated },
             { label: "Format", value: "A4 · one page" },
             { label: "Availability", value: "Booking from Feb 2027" },
-            { label: "Location", value: "Lisbon / Remote" },
+            { label: "Location", value: "Lahore / Remote" },
           ]}
         />
       </div>
@@ -105,22 +105,22 @@ export default function ResumePage() {
           <div className="resume-sheet-frame">
             <article
               className="resume-sheet"
-              aria-label="Résumé of Elias Caelum"
+              aria-label="Résumé of Zaid Ali"
             >
               <div className="resume-sheet-inner">
                 <header className="resume-header">
                   <div>
                     <p className="resume-kicker">Curriculum vitae · 2026</p>
-                    <h1 className="resume-name">Elias Caelum</h1>
+                    <h1 className="resume-name">Zaid Ali</h1>
                     <p className="resume-role">
                       Design engineer &amp; creative developer
                     </p>
                   </div>
                   <div className="resume-contact">
-                    <p>Lisbon, Portugal · Remote</p>
+                    <p>Lahore, Pakistan · Remote</p>
                     <p>{siteConfig.email}</p>
-                    <p>eliascaelum.com</p>
-                    <p>linkedin.com/in/eliascaelum</p>
+                    <p>devzaid.jawadiftikhar.com</p>
+                    <p>linkedin.com/in/devzaid</p>
                   </div>
                 </header>
 
@@ -132,7 +132,7 @@ export default function ResumePage() {
                         Independent design engineer working at the seam between
                         product design and front-end development. Ten years of
                         designing and building digital products for founders,
-                        product teams and cultural institutions across Europe.
+                        product teams and cultural institutions across Pakistan and beyond.
                         Comfortable leading a project end to end or joining a
                         team to raise the bar on a specific piece of work.
                       </p>
@@ -277,7 +277,7 @@ export default function ResumePage() {
                 </div>
 
                 <footer className="resume-footer">
-                  <p>Elias Caelum · Design engineer · Lisbon</p>
+                  <p>Zaid Ali · Design engineer · Lahore</p>
                   <p>References available on request</p>
                 </footer>
               </div>

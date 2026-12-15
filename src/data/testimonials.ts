@@ -4,7 +4,7 @@ export const testimonials: Testimonial[] = [
   {
     id: "mara-meridian",
     quote:
-      "Elias lives in the rare overlap where taste and engineering make each other better. He didn’t just redesign our platform; he gave the whole team a clearer way to think about it.",
+      "Zaid lives in the rare overlap where taste and engineering make each other better. He didn’t just redesign our platform; he gave the whole team a clearer way to think about it.",
     name: "Mara Lindqvist",
     role: "VP of Product",
     company: "Meridian Capital",
@@ -26,7 +26,7 @@ export const testimonials: Testimonial[] = [
   {
     id: "priya-motive",
     quote:
-      "The calmest person in a room full of moving parts. Elias asked better questions than our product team, then shipped a design system that made the answers visible.",
+      "The calmest person in a room full of moving parts. Zaid asked better questions than our product team, then shipped a design system that made the answers visible.",
     name: "Priya Raman",
     role: "Head of Design",
     company: "Motive Mobility",
@@ -37,7 +37,7 @@ export const testimonials: Testimonial[] = [
   {
     id: "sofia-forma",
     quote:
-      "Our work is quiet, and we needed a website that could be quiet too without disappearing. Elias gave us restraint with confidence. Clients now arrive already understanding what we care about.",
+      "Our work is quiet, and we needed a website that could be quiet too without disappearing. Zaid gave us restraint with confidence. Clients now arrive already understanding what we care about.",
     name: "Sofia Ventura",
     role: "Partner",
     company: "Forma Arquitetos",
@@ -68,7 +68,7 @@ export const testimonials: Testimonial[] = [
   {
     id: "clara-advisory",
     quote:
-      "Elias joined a messy early-stage conversation and left us with clarity, a prototype and a plan. No theatre, no jargon. Just an unusually good mind for product decisions.",
+      "Zaid joined a messy early-stage conversation and left us with clarity, a prototype and a plan. No theatre, no jargon. Just an unusually good mind for product decisions.",
     name: "Clara Nogueira",
     role: "Founder",
     company: "Vela",

@@ -15,7 +15,7 @@ import { PDFDocument } from "pdf-lib";
 import { startStaticServer } from "./lib/static-server.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "/caelum-portfolio").replace(
+const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "/devzaid-portfolio-template").replace(
   /\/$/,
   "",
 );
@@ -24,7 +24,7 @@ const pdfPath = path.join(
   root,
   "public",
   "resume",
-  "elias-caelum-resume.pdf",
+  "zaid-ali-resume.pdf",
 );
 
 const browserCandidates = [
@@ -64,9 +64,9 @@ if (build.status !== 0) {
   throw new Error("The static export failed; the résumé PDF was not updated.");
 }
 
-const tempDir = mkdtempSync(path.join(os.tmpdir(), "caelum-resume-"));
+const tempDir = mkdtempSync(path.join(os.tmpdir(), "devzaid-resume-"));
 const profileDir = path.join(tempDir, "profile");
-const tempPdf = path.join(tempDir, "elias-caelum-resume.pdf");
+const tempPdf = path.join(tempDir, "zaid-ali-resume.pdf");
 mkdirSync(profileDir, { recursive: true });
 
 const app = await startStaticServer({
@@ -164,7 +164,7 @@ try {
   }
 
   copyFileSync(tempPdf, pdfPath);
-  const deployedPdf = path.join(outRoot, "resume", "elias-caelum-resume.pdf");
+  const deployedPdf = path.join(outRoot, "resume", "zaid-ali-resume.pdf");
   if (existsSync(path.dirname(deployedPdf))) {
     copyFileSync(tempPdf, deployedPdf);
   }
@@ -174,5 +174,14 @@ try {
   );
 } finally {
   await app.close();
-  rmSync(tempDir, { recursive: true, force: true });
+  try {
+    rmSync(tempDir, {
+      recursive: true,
+      force: true,
+      maxRetries: 10,
+      retryDelay: 300,
+    });
+  } catch {
+    // A headless browser can briefly hold its temporary profile open on Windows.
+  }
 }

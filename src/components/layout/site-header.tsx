@@ -189,7 +189,7 @@ export function SiteHeader() {
                   </a>
                 </div>
                 <p className="font-mono text-[0.58rem] uppercase tracking-[0.1em] text-white/25">
-                  © {new Date().getFullYear()} Elias Caelum — Lisbon
+                  © {new Date().getFullYear()} Zaid Ali — Lahore
                 </p>
               </div>
             </div>
@@ -202,7 +202,7 @@ export function SiteHeader() {
       />
       <script
         dangerouslySetInnerHTML={{
-          __html: `document.addEventListener("click",function(e){var a=e.target.closest(".site-menu a");if(a){var d=a.closest("details");if(d)d.open=false;}var t=e.target.closest("[data-theme-toggle]");if(t){var dark=document.documentElement.classList.toggle("dark");try{localStorage.setItem("caelum-theme",dark?"dark":"light");}catch(e){}}});document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.querySelectorAll(".site-menu[open]").forEach(function(d){d.open=false;});}if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"&&!/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)){e.preventDefault();location.href="${withBasePath("/search/")}";}});`,
+          __html: `document.addEventListener("click",function(e){var a=e.target.closest(".site-menu a");if(a){var d=a.closest("details");if(d)d.open=false;}var t=e.target.closest("[data-theme-toggle]");if(t){var dark=document.documentElement.classList.toggle("dark");try{localStorage.setItem("devzaid-theme",dark?"dark":"light");}catch(e){}}});document.addEventListener("keydown",function(e){if(e.key==="Escape"){document.querySelectorAll(".site-menu[open]").forEach(function(d){d.open=false;});}if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"&&!/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)){e.preventDefault();location.href="${withBasePath("/search/")}";}});`,
         }}
       />
     </header>

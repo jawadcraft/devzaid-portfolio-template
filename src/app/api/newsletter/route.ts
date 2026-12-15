@@ -46,7 +46,7 @@ export async function POST(request: Request) {
         body: JSON.stringify({
           email: parsed.data.email,
           subscribedAt: new Date().toISOString(),
-          source: "eliascaelum.com",
+          source: "devzaid.jawadiftikhar.com",
         }),
       });
       if (!response.ok) throw new Error(`Webhook responded ${response.status}`);

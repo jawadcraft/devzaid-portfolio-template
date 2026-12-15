@@ -10,13 +10,13 @@ export const experience: Role[] = [
     start: "2022",
     end: "Present",
     role: "Independent design engineer",
-    company: "Caelum Studio",
-    location: "Lisbon / Remote",
+    company: "Devzaid Studio",
+    location: "Lahore / Remote",
     type: "Independent practice",
     summary:
       "A deliberately small practice working with founders and product teams on the full arc of a digital product — strategy, design, systems and front-end. Most partnerships run for months or years, not weeks.",
     highlights: [
-      "Led product design and the design system for Meridian’s wealth platform, now used by advisors across Europe.",
+      "Led product design and the design system for Meridian’s wealth platform, now used by advisors across Pakistan and beyond.",
       "Designed and built brand and booking experiences for Terra Collective, Forma and Nocturne Records.",
       "Partnered with early-stage founders as a fractional design lead through their first launches and funding rounds.",
       "Built a network of trusted specialists — motion, 3D, copy, photography — assembled per project, never sold as overhead.",
@@ -29,7 +29,7 @@ export const experience: Role[] = [
     end: "2022",
     role: "Senior product designer",
     company: "Northline",
-    location: "Berlin, Germany",
+    location: "Karachi, Pakistan",
     type: "Full-time",
     summary:
       "Joined a 40-person product studio to lead design on a financial planning platform and help establish a shared design system across three product teams.",
@@ -46,7 +46,7 @@ export const experience: Role[] = [
     end: "2021",
     role: "Product designer",
     company: "Fieldwork",
-    location: "London, United Kingdom",
+    location: "Islamabad, Pakistan",
     type: "Full-time",
     summary:
       "Designed service and digital products for cultural and civic clients, learning how to make rigorous work inside complex stakeholder environments.",
@@ -63,12 +63,12 @@ export const experience: Role[] = [
     end: "2019",
     role: "UI designer",
     company: "Studio Mono",
-    location: "Lisbon, Portugal",
+    location: "Lahore, Pakistan",
     type: "Full-time",
     summary:
       "First studio role: a broad education in typography, brand systems and the craft of making digital work that feels physical.",
     highlights: [
-      "Designed identities, websites and editorial systems for independent Portuguese brands.",
+      "Designed identities, websites and editorial systems for independent Pakistani brands.",
       "Learned the studio’s type-first approach to layout, still visible in everything I make.",
       "Started writing small front-end builds to protect the details in production.",
     ],
@@ -80,17 +80,17 @@ export const education: EducationEntry[] = [
   {
     period: "2012 — 2016",
     title: "BA (Hons) Interaction Design",
-    institution: "Lisbon School of Design & Technology",
-    location: "Lisbon, Portugal",
+    institution: "Lahore School of Design & Technology",
+    location: "Lahore, Pakistan",
     distinction: "First Class Honours",
     description:
       "A practice-led degree spanning interaction design, typography, physical computing and design history. Final project explored wayfinding in public hospitals, and was exhibited at the school’s graduate show.",
   },
   {
     period: "2015",
-    title: "Erasmus exchange — Visual Communication",
-    institution: "Werkplaats Typografie",
-    location: "Arnhem, Netherlands",
+    title: "Exchange programme — Visual Communication",
+    institution: "Indus Institute of Visual Communication",
+    location: "Karachi, Pakistan",
     distinction: "Studio programme",
     description:
       "A semester inside a renowned typography workshop: making books, interrogating grids and learning that constraint is a creative material.",
@@ -134,16 +134,16 @@ export const speaking = [
   {
     year: "2026",
     title: "Designing the handoff away",
-    venue: "Lisbon Design Week — Studio Sessions",
+    venue: "Lahore Design Week — Studio Sessions",
   },
   {
     year: "2025",
     title: "Systems that survive contact with production",
-    venue: "Front-end Lisbon",
+    venue: "Front-end Lahore",
   },
   {
     year: "2024",
     title: "The quiet interface",
-    venue: "Interaction Design Meetup, Porto",
+    venue: "Interaction Design Meetup, Karachi",
   },
 ];

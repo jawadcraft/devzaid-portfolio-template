@@ -42,7 +42,7 @@ export async function generateMetadata({
       url: `/blog/${post.slug}`,
       type: "article",
       publishedTime: `${post.date}T09:00:00Z`,
-      authors: ["Elias Caelum"],
+      authors: ["Zaid Ali"],
       section: post.category,
       tags: [post.category, "Design", "Engineering"],
       images: [
@@ -86,12 +86,12 @@ export default async function BlogPostPage({ params }: BlogPostProps) {
     dateModified: `${post.date}T09:00:00Z`,
     author: {
       "@type": "Person",
-      name: "Elias Caelum",
+      name: "Zaid Ali",
       url: absoluteUrl("/"),
     },
     publisher: {
       "@type": "Person",
-      name: "Elias Caelum",
+      name: "Zaid Ali",
       url: absoluteUrl("/"),
     },
     image: absoluteUrl(post.image.src),
@@ -170,7 +170,7 @@ export default async function BlogPostPage({ params }: BlogPostProps) {
               <div className="relative h-9 w-9 overflow-hidden rounded-full">
                 <ResponsiveImage
                   src="/images/portrait.jpg"
-                  alt="Elias Caelum"
+                  alt="Zaid Ali"
                   widths={[400]}
                   fallbackWidth={400}
                   sizes="36px"
@@ -178,7 +178,7 @@ export default async function BlogPostPage({ params }: BlogPostProps) {
                 />
               </div>
               <div>
-                <p className="text-[0.78rem] font-medium">Elias Caelum</p>
+                <p className="text-[0.78rem] font-medium">Zaid Ali</p>
                 <p className="text-[0.65rem] text-muted">
                   Design engineer & writer of occasional things
                 </p>
@@ -328,7 +328,7 @@ export default async function BlogPostPage({ params }: BlogPostProps) {
                   <div className="relative h-12 w-12 overflow-hidden rounded-full">
                     <ResponsiveImage
                       src="/images/portrait.jpg"
-                      alt="Elias Caelum"
+                      alt="Zaid Ali"
                       widths={[400]}
                       fallbackWidth={400}
                       sizes="48px"
@@ -336,9 +336,9 @@ export default async function BlogPostPage({ params }: BlogPostProps) {
                     />
                   </div>
                   <div>
-                    <p className="text-[0.85rem] font-medium">Written by Elias Caelum</p>
+                    <p className="text-[0.85rem] font-medium">Written by Zaid Ali</p>
                     <p className="mt-0.5 max-w-[28rem] text-[0.75rem] leading-relaxed text-muted">
-                      Independent design engineer in Lisbon. I write about the
+                      Independent design engineer in Lahore. I write about the
                       decisions behind the work, and the parts that never make
                       the case study.
                     </p>

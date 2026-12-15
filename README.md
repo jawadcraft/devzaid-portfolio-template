@@ -1,13 +1,13 @@
-# Caelum Portfolio — Free Next.js Portfolio Template
+# Devzaid Portfolio — Free Next.js Portfolio Template
 
 A premium, editorial portfolio website template for designers and developers, built with Next.js App Router, TypeScript, Tailwind CSS and selective Framer Motion interactions. It is free to download and adapt under the MIT licence — and it is the same site you are looking at, not a stripped-back demo.
 
 > **Free portfolio website template:** clone it, download the ZIP, replace the sample content and publish your own portfolio. The README, central data files and content checklist are designed to make that straightforward.
 
-**Live demo:** [caelum-portfolio.jawadiftikhar.com](https://caelum-portfolio.jawadiftikhar.com/) (once the custom domain is active)  
-**Current Pages URL:** [jawadiftikhar-dev.github.io/caelum-portfolio](https://jawadiftikhar-dev.github.io/caelum-portfolio/)  
-**Download:** [github.com/jawadiftikhar-dev/caelum-portfolio/archive/refs/heads/main.zip](https://github.com/jawadiftikhar-dev/caelum-portfolio/archive/refs/heads/main.zip)  
-**Repository:** [github.com/jawadiftikhar-dev/caelum-portfolio](https://github.com/jawadiftikhar-dev/caelum-portfolio)  
+**Live demo:** [devzaid.jawadiftikhar.com](https://devzaid.jawadiftikhar.com/)  
+**Pages URL:** [jawadiftikhar-dev.github.io/devzaid-portfolio-template](https://jawadiftikhar-dev.github.io/devzaid-portfolio-template/)  
+**Download:** [github.com/jawadiftikhar-dev/devzaid-portfolio-template/archive/refs/heads/main.zip](https://github.com/jawadiftikhar-dev/devzaid-portfolio-template/archive/refs/heads/main.zip)  
+**Repository:** [github.com/jawadiftikhar-dev/devzaid-portfolio-template](https://github.com/jawadiftikhar-dev/devzaid-portfolio-template)  
 **Built by:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
 
 ## Want it customized — or a full website built?
@@ -23,9 +23,9 @@ Whether you want this template made yours, a new site designed from scratch, or 
 
 > **Important — sample content**
 >
-> This repository ships with a **fictional persona and fictional portfolio content** (Elias Caelum, the clients, projects, testimonials, roles, achievements and certifications) so that every page can be presented as a complete design. None of it describes a real person, company or credential.
+> This repository ships with **sample project, client and testimonial content** (the case studies, testimonials, roles, achievements and certifications) so that every page can be presented as a complete design. The case studies, client names, metrics and testimonials are sample content and do not describe verified engagements.
 >
-> Replace the content in `src/data/` with your own verified information before publishing. See “Editing content” below. The project does not claim that this sample data is real.
+> Replace the sample projects, clients, testimonials and credentials in `src/data/` with verified information before publishing. See “Editing content” below. Replace anything you cannot substantiate before publishing.
 
 ---
 
@@ -118,46 +118,46 @@ npm run preview:static
 
 - `STATIC_EXPORT=true` — enables `output: "export"` and `trailingSlash`
 - `NEXT_PUBLIC_STATIC_EXPORT=true` — tells the forms to use their static fallback
-- `NEXT_PUBLIC_BASE_PATH=/caelum-portfolio` — project-site base path
+- `NEXT_PUBLIC_BASE_PATH=/devzaid-portfolio-template` — project-site base path
 - `NEXT_PUBLIC_SITE_URL=https://<owner>.github.io`
 
 It temporarily moves the server-only POST API routes out of `src/app/` (static export only supports `GET` handlers), builds into `out/`, restores the routes, flattens Next's segment-cache payload filenames for static hosting, and writes `out/.nojekyll` so GitHub Pages serves the `_next` assets.
 
-`preview:static` serves `out/` at the same `/caelum-portfolio/` path used by Pages:
+`preview:static` serves `out/` at the same `/devzaid-portfolio-template/` path used by Pages:
 
-<http://127.0.0.1:4173/caelum-portfolio/>
+<http://127.0.0.1:4173/devzaid-portfolio-template/>
 
 The workflow runs on every push to `main`, builds the static export, and deploys it with `actions/deploy-pages`.
 
 ### Custom domain
 
-This project is prepared for `caelum-portfolio.jawadiftikhar.com`. Add these records at the DNS provider for `jawadiftikhar.com` (currently Cloudflare):
+This project is prepared for `devzaid.jawadiftikhar.com`. Add these records at the DNS provider for `jawadiftikhar.com` (Hostinger DNS):
 
 | Type | Name / host | Value / target | Proxy | TTL |
 | --- | --- | --- | --- | --- |
-| `CNAME` | `caelum-portfolio` | `jawadiftikhar-dev.github.io` | **DNS only** (grey cloud) | Auto / 3600 |
+| `CNAME` | `devzaid-portfolio-template` | `jawadiftikhar-dev.github.io` | **DNS only** (grey cloud) | Auto / 3600 |
 
 Do not add an `A` or `AAAA` record for this subdomain, and do not enable the Cloudflare orange-cloud proxy — GitHub Pages needs to validate the CNAME and issue its own TLS certificate.
 
 Then:
 
-1. Set the repository variable `CUSTOM_DOMAIN` to `caelum-portfolio.jawadiftikhar.com` (Settings → Secrets and variables → Actions → Variables).
+1. Set the repository variable `CUSTOM_DOMAIN` to `devzaid.jawadiftikhar.com` (Settings → Secrets and variables → Actions → Variables).
 2. Re-run the `Deploy to GitHub Pages` workflow. `build:static` reads `CUSTOM_DOMAIN`, switches the base path to `/`, sets `NEXT_PUBLIC_SITE_URL` to the custom domain and writes `out/CNAME`.
-3. In Settings → Pages, set **Custom domain** to `caelum-portfolio.jawadiftikhar.com`, save, wait for the DNS check, then enable **Enforce HTTPS**.
+3. In Settings → Pages, set **Custom domain** to `devzaid.jawadiftikhar.com`, save, wait for the DNS check, then enable **Enforce HTTPS**.
 
 Verify the record before switching:
 
 ```bash
-nslookup caelum-portfolio.jawadiftikhar.com
+nslookup devzaid.jawadiftikhar.com
 ```
 
-It should resolve to GitHub Pages (`jawadiftikhar-dev.github.io`). The switch is intentionally opt-in so the current `github.io/caelum-portfolio` URL keeps working until DNS is ready.
+It should resolve to GitHub Pages (`jawadiftikhar-dev.github.io`). The switch is intentionally opt-in so the current `github.io/devzaid-portfolio-template` URL keeps working until DNS is ready.
 
 ### Forms on GitHub Pages
 
 The normal `next start` build keeps the validated `/api/contact` and `/api/newsletter` route handlers. A static export has no server, so the deployed form uses a transparent fallback:
 
-- Contact validates every field, then opens a prefilled email draft to `hello@eliascaelum.com`
+- Contact validates every field, then opens a prefilled email draft to `hello@devzaid.com`
 - Newsletter validates the address, then opens a prefilled subscription email
 - Both still announce the result with accessible inline states and toasts
 
@@ -180,7 +180,7 @@ Regenerate the PDF after changing résumé content or styles:
 npm run resume
 ```
 
-The command rebuilds the static export, prints the page, verifies **1 page at 595 × 842 pt**, and writes `public/resume/elias-caelum-resume.pdf`. It uses a local Chrome or Edge installation; set `CHROME_PATH` or `EDGE_PATH` if auto-detection fails.
+The command rebuilds the static export, prints the page, verifies **1 page at 595 × 842 pt**, and writes `public/resume/zaid-ali-resume.pdf`. It uses a local Chrome or Edge installation; set `CHROME_PATH` or `EDGE_PATH` if auto-detection fails.
 
 Printing from the browser (`Print this page`) uses the same CSS and produces the same one-page sheet.
 
@@ -255,7 +255,7 @@ NEWSLETTER_WEBHOOK_URL=
 ```
 
 - `NEXT_PUBLIC_SITE_URL` — public origin used for canonical URLs, sitemap, RSS, JSON-LD and Open Graph
-- `NEXT_PUBLIC_BASE_PATH` — optional sub-path such as `/caelum-portfolio`; leave empty for a root domain
+- `NEXT_PUBLIC_BASE_PATH` — optional sub-path such as `/devzaid-portfolio-template`; leave empty for a root domain
 - `CONTACT_WEBHOOK_URL` / `NEWSLETTER_WEBHOOK_URL` — optional delivery endpoints for the server build
 - `CUSTOM_DOMAIN` — optional build-time value used by `build:static` and the Pages workflow; setting it switches the build to a root custom domain and writes `out/CNAME`
 

@@ -7,7 +7,7 @@ export function cn(...inputs: ClassValue[]) {
 
 const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").replace(/\/$/, "");
 const siteOrigin = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://eliascaelum.com"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://devzaid.jawadiftikhar.com"
 ).replace(/\/$/, "");
 
 /** The public origin including the GitHub Pages project path, when present. */

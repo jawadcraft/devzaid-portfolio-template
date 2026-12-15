@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const repoSlug =
-  process.env.GITHUB_REPOSITORY?.split("/").pop() ?? "caelum-portfolio";
+  process.env.GITHUB_REPOSITORY?.split("/").pop() ?? "devzaid-portfolio-template";
 const owner =
   process.env.GITHUB_REPOSITORY_OWNER ?? "jawadiftikhar-dev";
 const customDomain = (process.env.CUSTOM_DOMAIN ?? "")

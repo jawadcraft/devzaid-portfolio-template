@@ -4,7 +4,7 @@ import { LegalPage, type LegalSection } from "@/components/legal/legal-page";
 export const metadata: Metadata = {
   title: "Privacy policy",
   description:
-    "How Elias Caelum collects, uses and protects personal information submitted through this website — in clear, plain language.",
+    "How Zaid Ali collects, uses and protects personal information submitted through this website — in clear, plain language.",
   alternates: { canonical: "/privacy" },
   robots: { index: true, follow: true },
 };
@@ -14,8 +14,8 @@ const sections: LegalSection[] = [
     id: "who-i-am",
     title: "Who I am",
     paragraphs: [
-      "This website is operated by Elias Caelum, an independent design engineer based in Lisbon, Portugal. For the purposes of the EU General Data Protection Regulation (GDPR), Elias Caelum is the data controller for personal information collected through this site.",
-      "You can contact me about anything relating to privacy or your personal data at hello@eliascaelum.com.",
+      "This website is operated by Zaid Ali, an independent design engineer based in Lahore, Pakistan. For the purposes of applicable data protection laws, including where relevant the GDPR, Zaid Ali is the data controller for personal information collected through this site.",
+      "You can contact me about anything relating to privacy or your personal data at hello@devzaid.com.",
     ],
   },
   {
@@ -60,14 +60,14 @@ const sections: LegalSection[] = [
     title: "Service providers",
     paragraphs: [
       "I use a small number of service providers to operate this site and my practice, including a hosting provider, an email provider and — where configured — a form delivery service. These providers process data only on my instructions and under appropriate data processing agreements.",
-      "If a provider processes data outside the European Economic Area, the transfer is protected by an adequacy decision or standard contractual clauses approved by the European Commission.",
+      "If a provider processes data outside Pakistan, the transfer is protected by appropriate safeguards and standard contractual clauses.",
     ],
   },
   {
     id: "retention",
     title: "How long I keep information",
     paragraphs: [
-      "Enquiries that do not lead to a project are kept for up to 24 months so that I can pick up the conversation if it becomes relevant again. Project and financial records are kept for the period required by Portuguese law, generally up to 10 years for accounting purposes.",
+      "Enquiries that do not lead to a project are kept for up to 24 months so that I can pick up the conversation if it becomes relevant again. Project and financial records are kept for the period required by Pakistani law, generally up to 10 years for accounting purposes.",
       "Newsletter data is kept until you unsubscribe or ask to be removed. Unsubscribing removes you from active sending immediately; a suppression record may be kept to ensure you are not contacted again by mistake.",
     ],
   },
@@ -75,8 +75,8 @@ const sections: LegalSection[] = [
     id: "your-rights",
     title: "Your rights",
     paragraphs: [
-      "Under the GDPR, you have the right to access, correct, delete, restrict or object to the processing of your personal data, and the right to data portability. Where processing is based on consent, you also have the right to withdraw it at any time.",
-      "To exercise any of these rights, email hello@eliascaelum.com. I will respond within one month. You also have the right to lodge a complaint with the Portuguese supervisory authority, the Comissão Nacional de Proteção de Dados (CNPD), or with the supervisory authority in your own country of residence.",
+      "Under applicable data protection laws, including the GDPR where relevant, you have the right to access, correct, delete, restrict or object to the processing of your personal data, and the right to data portability. Where processing is based on consent, you also have the right to withdraw it at any time.",
+      "To exercise any of these rights, email hello@devzaid.com. I will respond within one month. You also have the right to lodge a complaint with the relevant supervisory authority in your country of residence.",
     ],
   },
   {
@@ -104,7 +104,7 @@ const sections: LegalSection[] = [
     id: "contact",
     title: "Contact",
     paragraphs: [
-      "For any question about this policy or your personal data, contact Elias Caelum at hello@eliascaelum.com. If you would prefer to write by post, I can provide a postal address on request.",
+      "For any question about this policy or your personal data, contact Zaid Ali at hello@devzaid.com. If you would prefer to write by post, I can provide a postal address on request.",
     ],
   },
 ];

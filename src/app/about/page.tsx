@@ -13,12 +13,12 @@ import { ContactCta } from "@/components/sections/contact-cta";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Elias Caelum is an independent design engineer in Lisbon working between product design and front-end development. The story, values and working philosophy behind the practice.",
+    "Zaid Ali is an independent design engineer in Lahore working between product design and front-end development. The story, values and working philosophy behind the practice.",
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "About Elias Caelum",
+    title: "About Zaid Ali",
     description:
-      "A designer who ships. An engineer who cares how it feels. The story behind Caelum Studio.",
+      "A designer who ships. An engineer who cares how it feels. The story behind Devzaid Studio.",
     url: "/about",
     images: [ogImage],
   },
@@ -36,13 +36,13 @@ export default function AboutPage() {
             <br /> <em className="italic">the details slip.</em>
           </>
         }
-        intro="I’m Elias Caelum, an independent design engineer based in Lisbon. For the past decade I’ve been making digital products, identities and interfaces that aim to be useful first and memorable second — though the good ones tend to be both."
+        intro="I’m Zaid Ali, an independent design engineer based in Lahore. For the past decade I’ve been making digital products, identities and interfaces that aim to be useful first and memorable second — though the good ones tend to be both."
         breadcrumb={[{ label: "About" }]}
         meta={[
-          { label: "Based in", value: "Lisbon, Portugal" },
+          { label: "Based in", value: "Lahore, Pakistan" },
           { label: "Practice", value: "Independent since 2022" },
           { label: "Focus", value: "Product, brand & front-end" },
-          { label: "Working", value: "Across Europe & North America" },
+          { label: "Working", value: "Worldwide, remotely" },
         ]}
       />
 
@@ -58,7 +58,7 @@ export default function AboutPage() {
                 <div className="portrait-frame relative aspect-[4/5] overflow-hidden border border-line">
                   <ResponsiveImage
                     src="/images/portrait.jpg"
-                    alt="Elias Caelum photographed against a warm plaster wall in Lisbon"
+                    alt="Zaid Ali photographed against a warm plaster wall in Lahore"
                     widths={[400, 800, 1200]}
                     priority
                     sizes="(max-width: 1024px) 90vw, 31rem"
@@ -66,7 +66,7 @@ export default function AboutPage() {
                   />
                 </div>
                 <div className="mt-4 flex items-center justify-between font-mono text-[0.58rem] uppercase tracking-[0.12em] text-muted">
-                  <span>Elias Caelum — Lisbon, 2026</span>
+                  <span>Zaid Ali — Lahore, 2026</span>
                   <span>Portrait 01</span>
                 </div>
                 <div className="mt-8 flex items-center gap-3 rounded-full border border-line bg-surface px-4 py-2.5">
@@ -103,10 +103,10 @@ export default function AboutPage() {
               <Reveal delay={0.14}>
                 <div className="mt-10 border-t border-line pt-6">
                   <p className="font-serif text-3xl italic tracking-[-0.03em]">
-                    Elias
+                    Zaid
                   </p>
                   <p className="mt-1 font-mono text-[0.58rem] uppercase tracking-[0.12em] text-muted">
-                    Design engineer · Founder, Caelum Studio
+                    Design engineer · Founder, Devzaid Studio
                   </p>
                 </div>
               </Reveal>
@@ -185,8 +185,8 @@ export default function AboutPage() {
                   <br /> in <em className="italic">chapters.</em>
                 </h2>
                 <p className="mt-6 max-w-[22rem] text-sm leading-relaxed text-ink-soft">
-                  From a first studio job in Lisbon to independent practice via
-                  London and Berlin. Different cities, the same fascination:
+                  From a first studio job in Lahore to independent practice via
+                  Islamabad and Karachi. Different cities, the same fascination:
                   what makes digital work feel human.
                 </p>
                 <Link
@@ -240,7 +240,7 @@ export default function AboutPage() {
                   <br /> <em className="italic">learning.</em>
                 </h2>
                 <p className="mt-6 max-w-[21rem] text-sm leading-relaxed text-ink-soft">
-                  A design degree, a typography exchange in Arnhem, and a
+                  A design degree, a typography exchange in Karachi, and a
                   standing habit of learning in public. The credentials matter
                   less than what they made possible.
                 </p>

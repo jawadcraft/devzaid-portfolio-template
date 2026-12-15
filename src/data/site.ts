@@ -1,23 +1,23 @@
 import { siteUrl } from "@/lib/utils";
 
 export const siteConfig = {
-  name: "Elias Caelum",
-  shortName: "Elias",
-  brand: "Caelum",
+  name: "Zaid Ali",
+  shortName: "Zaid",
+  brand: "Devzaid",
   role: "Design Engineer & Creative Developer",
-  title: "Elias Caelum — Design Engineer in Lisbon",
+  title: "Zaid Ali — Design Engineer in Lahore",
   description:
     "Independent design engineer crafting considered digital products, brands and interfaces for ambitious teams. This site is also a free, open-source Next.js portfolio template you can download and make your own.",
   longDescription:
-    "Elias Caelum is an independent design engineer working between product design and front-end development. He helps ambitious teams turn complex ideas into clear, characterful digital products — from first sketch to production code. The site is also a free, open-source Next.js portfolio template.",
+    "Zaid Ali is an independent design engineer working between product design and front-end development. He helps ambitious teams turn complex ideas into clear, characterful digital products — from first sketch to production code. The site is also a free, open-source Next.js portfolio template.",
   url: siteUrl,
-  email: "hello@eliascaelum.com",
+  email: "hello@devzaid.com",
   location: {
-    city: "Lisbon",
-    country: "Portugal",
-    timezone: "Europe/Lisbon",
-    timezoneLabel: "WEST (UTC+1)",
-    coordinates: "38.7223° N, 9.1393° W",
+    city: "Lahore",
+    country: "Pakistan",
+    timezone: "Asia/Karachi",
+    timezoneLabel: "PKT (UTC+5)",
+    coordinates: "31.5204° N, 74.3587° E",
   },
   availability: {
     available: true,
@@ -30,29 +30,29 @@ export const siteConfig = {
     {
       label: "LinkedIn",
       href: "https://www.linkedin.com/",
-      handle: "in/eliascaelum",
+      handle: "in/devzaid",
     },
     {
       label: "GitHub",
       href: "https://github.com/",
-      handle: "@eliascaelum",
+      handle: "@devzaid",
     },
     {
       label: "Dribbble",
       href: "https://dribbble.com/",
-      handle: "@eliascaelum",
+      handle: "@devzaid",
     },
     {
       label: "Instagram",
       href: "https://www.instagram.com/",
-      handle: "@eliascaelum",
+      handle: "@devzaid",
     },
   ],
   hero: {
-    eyebrow: "Independent design engineer — Lisbon, Portugal",
+    eyebrow: "Independent design engineer — Lahore, Pakistan",
     headline: ["I design", "interfaces", "with a pulse."],
     intro:
-      "I’m Elias, an independent design engineer working where product thinking, interface design and production code meet. I help ambitious teams make digital products that feel considered — and impossible to confuse with anyone else’s.",
+      "I’m Zaid, an independent design engineer working where product thinking, interface design and production code meet. I help ambitious teams make digital products that feel considered — and impossible to confuse with anyone else’s.",
     primaryCta: "Explore selected work",
     secondaryCta: "Start a project",
   },
@@ -60,17 +60,17 @@ export const siteConfig = {
     intro:
       "I work at the seam between product design and front-end engineering. That usually means fewer handoffs, sharper decisions and a final product that looks like the idea we started with.",
     paragraphs: [
-      "Raised in Porto, based in Lisbon. I’ve spent the last decade designing and building digital products for early-stage founders, product teams and cultural institutions across Europe. Before going independent, I worked in-house and in studios — Northline in Berlin, Fieldwork in London, Studio Mono in Lisbon — learning how good work actually gets made.",
+      "Raised in Karachi, based in Lahore. I’ve spent the last decade designing and building digital products for early-stage founders, product teams and cultural institutions across Pakistan and beyond. Before going independent, I worked in-house and in studios — Northline in Karachi, Fieldwork in Islamabad, Studio Mono in Lahore — learning how good work actually gets made.",
       "My practice brings strategy, interaction design, design systems and production-grade front-end into one conversation. I care about the moment a product stops feeling like software and starts feeling obvious. I care, too, about the unglamorous parts: edge cases, empty states, performance budgets and the tiny details that decide whether something is trusted.",
       "I keep the studio deliberately small. A handful of partners each year, direct communication, no account layer. When a project needs specialists — motion, 3D, copy, photography — I bring in people I’ve worked with for years, and we make something better than any of us would alone.",
     ],
     mission:
       "To make digital work that earns attention honestly — through clarity, character and care rather than noise.",
     offScreen: [
-      "Long-distance cycling on roads that end in the sea",
+      "Long-distance cycling on roads that climb into the Margalla Hills",
       "Film photography, mostly unfinished rolls",
       "Cooking for more people than planned",
-      "Keeping a growing list of Lisbon’s best pastéis de nata",
+      "Keeping a growing list of Lahore’s best chai spots",
     ],
   },
   values: [
@@ -148,9 +148,9 @@ export const siteConfig = {
     },
     {
       year: "2022",
-      title: "Back to Lisbon",
+      title: "Back to Lahore",
       detail:
-        "After three years between London and Berlin, I returned home and set up a studio close to the river.",
+        "After three years between Islamabad and Karachi, I returned home and set up a studio close to the river.",
     },
   ],
   stats: [
@@ -166,10 +166,10 @@ export const siteConfig = {
     lastUpdated: "December 2026",
   },
   repository: {
-    label: "Caelum portfolio source",
-    url: "https://github.com/jawadiftikhar-dev/caelum-portfolio",
+    label: "Devzaid portfolio source",
+    url: "https://github.com/jawadiftikhar-dev/devzaid-portfolio-template",
     download:
-      "https://github.com/jawadiftikhar-dev/caelum-portfolio/archive/refs/heads/main.zip",
+      "https://github.com/jawadiftikhar-dev/devzaid-portfolio-template/archive/refs/heads/main.zip",
   },
   credits: {
     label: "Built by Jawad Iftikhar",

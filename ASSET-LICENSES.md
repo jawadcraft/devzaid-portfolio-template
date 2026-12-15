@@ -1,6 +1,6 @@
 # Asset Licences
 
-This file records the ownership and licensing of the visual and typographic assets used in the Caelum portfolio project.
+This file records the ownership and licensing of the visual and typographic assets used in the Devzaid portfolio project.
 
 ## Project photography and original artwork
 
@@ -19,7 +19,7 @@ For permission or a custom licence, contact [hello@jawadiftikhar.com](mailto:hel
 
 The following were designed and produced for this project by **Jawad Iftikhar** and are **© 2026 Jawad Iftikhar. All rights reserved.**
 
-- The Elias Caelum wordmark and asterisk mark
+- The Devzaid / Zaid Ali wordmark and asterisk mark
 - `public/icon.svg`, `public/favicon.ico`, `public/icon-192.png`, `public/icon-512.png` and `public/apple-icon.png`
 - The Open Graph composition in `public/images/og.png`
 - The custom layout, colour system and visual identity of the site
@@ -53,7 +53,7 @@ The source code of this project is released under the [MIT License](LICENSE). Th
 The MIT licence covers the code only. It does **not** grant rights to:
 
 - the project photography in `public/images/`;
-- the custom Elias Caelum wordmark, asterisk mark, icons or Open Graph artwork;
+- the custom Devzaid / Zaid Ali wordmark, asterisk mark, icons or Open Graph artwork;
 - the fonts (these remain under the SIL Open Font License);
 - any third-party library or its trademarks.
 

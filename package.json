@@ -1,8 +1,8 @@
 {
-  "name": "caelum-portfolio",
+  "name": "devzaid-portfolio-template",
   "version": "1.0.0",
   "private": true,
-  "description": "Elias Caelum - independent design engineer. An editorial portfolio built with Next.js, TypeScript and Tailwind CSS.",
+  "description": "Zaid Ali - independent design engineer. An editorial portfolio built with Next.js, TypeScript and Tailwind CSS.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

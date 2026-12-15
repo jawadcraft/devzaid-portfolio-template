@@ -69,7 +69,7 @@ export function ContactCta({
               </div>
               <div className="flex items-center justify-between gap-6 lg:col-span-4 lg:flex-col lg:items-end">
                 <CircularBadge
-                  text="Available for select projects · Lisbon · 2027 ·"
+                  text="Available for select projects · Lahore · 2027 ·"
                   className="[&_svg]:text-[#f2f3ed]"
                 />
                 <p className="font-mono text-[0.62rem] uppercase leading-relaxed tracking-[0.12em] text-[#f2f3ed]/40 lg:text-right">

@@ -22,7 +22,7 @@ export function contactMailto(values: ContactFormValues) {
     values.message,
     "",
     "—",
-    "Sent from eliascaelum.com",
+    "Sent from devzaid.jawadiftikhar.com",
   ]
     .filter((line) => line !== null)
     .join("\n");
@@ -33,10 +33,10 @@ export function contactMailto(values: ContactFormValues) {
 export function newsletterMailto(email: string) {
   const subject = "Newsletter subscription";
   const body = [
-    `Please add ${email} to the Caelum Studio letter.`,
+    `Please add ${email} to the Devzaid Studio letter.`,
     "",
     "—",
-    "Sent from eliascaelum.com",
+    "Sent from devzaid.jawadiftikhar.com",
   ].join("\n");
 
   return `mailto:${siteConfig.email}?subject=${encode(subject)}&body=${encode(body)}`;

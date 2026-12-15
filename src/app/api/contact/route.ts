@@ -75,7 +75,7 @@ export async function POST(request: Request) {
         {
           ok: false,
           message:
-            "The message could not be delivered. Please email hello@eliascaelum.com directly.",
+            "The message could not be delivered. Please email hello@devzaid.com directly.",
         },
         { status: 502 },
       );

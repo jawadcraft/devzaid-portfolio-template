@@ -14,10 +14,10 @@ import { ogImage } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Product design, design engineering, brand identity and creative development. How Elias Caelum works with founders and product teams, from discovery to launch.",
+    "Product design, design engineering, brand identity and creative development. How Zaid Ali works with founders and product teams, from discovery to launch.",
   alternates: { canonical: "/services" },
   openGraph: {
-    title: "Services — Elias Caelum",
+    title: "Services — Zaid Ali",
     description:
       "Four ways to work together: product design, design engineering, brand identity and creative development.",
     url: "/services",
@@ -75,7 +75,7 @@ export default function ServicesPage() {
         intro="I work with a small number of teams each year on things that need both a designer’s judgement and an engineer’s understanding. Here’s how that usually looks."
         breadcrumb={[{ label: "Services" }]}
         meta={[
-          { label: "Based in", value: "Lisbon, working worldwide" },
+          { label: "Based in", value: "Lahore, working worldwide" },
           { label: "Availability", value: "Booking from Feb 2027" },
           { label: "Typical engagement", value: "6–14 weeks" },
           { label: "Starting point", value: "A short conversation" },

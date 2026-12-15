@@ -39,16 +39,16 @@ const ogSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630"
     <path d="M68 127 162 163"/>
     <path d="M162 127 68 163"/>
   </g>
-  <text x="190" y="118" font-family="Consolas, monospace" font-size="14" letter-spacing="4" fill="#9AA2A8">ELIAS CAELUM / PORTFOLIO 2026</text>
+  <text x="190" y="118" font-family="Consolas, monospace" font-size="14" letter-spacing="4" fill="#9AA2A8">ZAID ALI / PORTFOLIO 2026</text>
   <text x="58" y="275" font-family="Arial, sans-serif" font-weight="bold" font-size="44" letter-spacing="0" fill="#F2F3ED">Design engineer</text>
   <text x="58" y="337" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="54" fill="#D6FA4F">with a pulse.</text>
   <text x="64" y="407" font-family="Arial, sans-serif" font-size="20" fill="#C9CFC7">Considered digital products, brands and</text>
   <text x="64" y="437" font-family="Arial, sans-serif" font-size="20" fill="#C9CFC7">interfaces — from first sketch to</text>
   <text x="64" y="467" font-family="Arial, sans-serif" font-size="20" fill="#C9CFC7">production code.</text>
   <line x1="64" y1="505" x2="230" y2="505" stroke="#F2F3ED" stroke-opacity="0.25"/>
-  <text x="64" y="548" font-family="Consolas, monospace" font-size="11" letter-spacing="2" fill="#9AA2A8">LISBON, PORTUGAL</text>
+  <text x="64" y="548" font-family="Consolas, monospace" font-size="11" letter-spacing="2" fill="#9AA2A8">LAHORE, PAKISTAN</text>
   <text x="64" y="572" font-family="Consolas, monospace" font-size="11" letter-spacing="2" fill="#9AA2A8">PRODUCT / BRAND / WEB</text>
-  <text x="64" y="596" font-family="Consolas, monospace" font-size="11" letter-spacing="2" fill="#9AA2A8">ELIASCAELUM.COM</text>
+  <text x="64" y="596" font-family="Consolas, monospace" font-size="11" letter-spacing="2" fill="#9AA2A8">DEVZAID.JAWADIFTIKHAR.COM</text>
 </svg>`;
 
 const portrait = await sharp(path.join(imagesDir, "portrait.jpg"))

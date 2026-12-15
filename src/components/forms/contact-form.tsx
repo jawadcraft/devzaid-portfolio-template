@@ -25,10 +25,10 @@ const projectTypes = [
 
 const budgets = [
   "Not sure yet",
-  "Under €10,000",
-  "€10,000–€20,000",
-  "€20,000–€40,000",
-  "€40,000+",
+  "Under PKR 250,000",
+  "PKR 250,000–500,000",
+  "PKR 500,000–1,000,000",
+  "PKR 1,000,000+",
 ] as const;
 
 export function ContactForm() {
@@ -64,7 +64,7 @@ export function ContactForm() {
       window.location.href = contactMailto(values);
       toast.success("Email draft ready", {
         description:
-          "Send the message from your mail app, or email hello@eliascaelum.com directly.",
+          "Send the message from your mail app, or email hello@devzaid.com directly.",
       });
       return;
     }
@@ -92,7 +92,7 @@ export function ContactForm() {
         description:
           error instanceof Error
             ? error.message
-            : "Please try again, or email hello@eliascaelum.com directly.",
+            : "Please try again, or email hello@devzaid.com directly.",
       });
     }
   };
@@ -276,7 +276,7 @@ export function ContactForm() {
               {...register("consent")}
             />
             <span>
-              I’m happy for Elias to keep this information and contact me about
+              I’m happy for Zaid to keep this information and contact me about
               this enquiry. I’ve read the{" "}
               <Link
                 href="/privacy"

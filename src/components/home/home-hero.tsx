@@ -50,7 +50,7 @@ export function HomeHero({ project, stats, intro }: { project: HeroProject; stat
               Available for select projects
             </span>
             <span className="label-text hidden sm:inline">
-              Lisbon, PT · 38.7223° N
+              Lahore, PK · 31.5204° N
             </span>
           </div>
           <div className="hidden items-center gap-4 md:flex">
@@ -104,7 +104,7 @@ export function HomeHero({ project, stats, intro }: { project: HeroProject; stat
               <div className="col-span-7 relative aspect-[3/4] overflow-hidden rounded-[0.35rem] border border-line bg-elevated">
                 <ResponsiveImage
                   src="/images/portrait.jpg"
-                  alt="Portrait of Elias Caelum in a black turtleneck"
+                  alt="Portrait of Zaid Ali in a black turtleneck"
                   priority
                   widths={[400, 800, 1200]}
                   fallbackWidth={800}
@@ -118,10 +118,10 @@ export function HomeHero({ project, stats, intro }: { project: HeroProject; stat
                 <div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-3 text-white">
                   <div>
                     <p className="font-display text-base leading-none tracking-[-0.03em]">
-                      Elias Caelum
+                      Zaid Ali
                     </p>
                     <p className="mt-1 font-mono text-[0.5rem] uppercase tracking-[0.12em] text-white/60">
-                      Lisbon / 2026
+                      Lahore / 2026
                     </p>
                   </div>
                   <span className="font-mono text-[0.5rem] text-white/45">01</span>

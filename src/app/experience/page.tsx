@@ -13,10 +13,10 @@ import { withBasePath } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Experience",
   description:
-    "A decade of product design and engineering — from Studio Mono in Lisbon to Fieldwork in London, Northline in Berlin and independent practice at Caelum Studio.",
+    "A decade of product design and engineering — from Studio Mono in Lahore to Fieldwork in Islamabad, Northline in Karachi and independent practice at Devzaid Studio.",
   alternates: { canonical: "/experience" },
   openGraph: {
-    title: "Experience — Elias Caelum",
+    title: "Experience — Zaid Ali",
     description:
       "Ten years of designing and building digital products. A professional timeline.",
     url: "/experience",
@@ -39,9 +39,9 @@ export default function ExperiencePage() {
         breadcrumb={[{ label: "Experience" }]}
         meta={[
           { label: "Years in practice", value: "10" },
-          { label: "Cities", value: "Lisbon · London · Berlin" },
+          { label: "Cities", value: "Lahore · Islamabad · Karachi" },
           { label: "Industries", value: "6" },
-          { label: "Currently", value: "Independent, Lisbon" },
+          { label: "Currently", value: "Independent, Lahore" },
         ]}
       />
 
@@ -175,7 +175,7 @@ export default function ExperiencePage() {
                 <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={1.5} />
               </Link>
               <a
-                href={withBasePath("/resume/elias-caelum-resume.pdf")}
+                href={withBasePath("/resume/zaid-ali-resume.pdf")}
                 download
                 className="btn btn-outline"
               >

@@ -20,10 +20,10 @@ import { ogImage } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Free Next.js Portfolio Template — Caelum",
+    absolute: "Free Next.js Portfolio Template — Devzaid",
   },
   description:
-    "Download Caelum, a free Next.js portfolio template for designers and developers. TypeScript, Tailwind CSS, a one-page résumé, SEO, accessible components and a GitHub Pages deploy workflow.",
+    "Download Devzaid, a free Next.js portfolio template for designers and developers. TypeScript, Tailwind CSS, a one-page résumé, SEO, accessible components and a GitHub Pages deploy workflow.",
   keywords: [
     "free portfolio template",
     "free portfolio website",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/free-portfolio-template" },
   robots: { index: true, follow: true },
   openGraph: {
-    title: "Free Next.js Portfolio Template — Caelum",
+    title: "Free Next.js Portfolio Template — Devzaid",
     description:
       "A free, production-ready Next.js portfolio template with a one-page A4 résumé, SEO and GitHub Pages deployment.",
     url: "/free-portfolio-template",
@@ -101,7 +101,7 @@ const steps = [
     number: "01",
     title: "Download or clone",
     body: "Take the ZIP or clone the public repository. The sample content is fictional and clearly labelled, so you can replace it safely.",
-    code: "git clone https://github.com/jawadiftikhar-dev/caelum-portfolio.git",
+    code: "git clone https://github.com/jawadiftikhar-dev/devzaid-portfolio-template.git",
   },
   {
     number: "02",
@@ -164,7 +164,7 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "SoftwareApplication",
-      name: "Caelum Portfolio Template",
+      name: "Devzaid Portfolio Template",
       applicationCategory: "DeveloperApplication",
       operatingSystem: "Web",
       description:
@@ -198,7 +198,7 @@ const jsonLd = {
     },
     {
       "@type": "WebPage",
-      name: "Free Next.js Portfolio Template — Caelum",
+      name: "Free Next.js Portfolio Template — Devzaid",
       url: absoluteUrl("/free-portfolio-template"),
       description:
         "Download a free, production-ready Next.js portfolio template with a one-page résumé, SEO and GitHub Pages deployment.",
@@ -233,7 +233,7 @@ export default function FreePortfolioTemplatePage() {
             <br /> with a <em className="italic">point of view.</em>
           </>
         }
-        intro="Caelum is the complete portfolio website template you are looking at — free to download, inspect and make your own. Next.js, TypeScript, Tailwind CSS, a one-page A4 résumé, real SEO and a GitHub Pages workflow included."
+        intro="Devzaid is the complete portfolio website template you are looking at — free to download, inspect and make your own. Next.js, TypeScript, Tailwind CSS, a one-page A4 résumé, real SEO and a GitHub Pages workflow included."
         breadcrumb={[{ label: "Free portfolio template" }]}
         meta={[
           { label: "Price", value: "Free, forever" },

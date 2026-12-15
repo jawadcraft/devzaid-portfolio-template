@@ -7,8 +7,8 @@ export const dynamic = "force-static";
 export default function manifest(): MetadataRoute.Manifest {
   const start = withBasePath("/");
   return {
-    name: "Elias Caelum — Design Engineer",
-    short_name: "Elias Caelum",
+    name: "Zaid Ali — Design Engineer",
+    short_name: "Zaid Ali",
     description: siteConfig.description,
     id: start,
     start_url: start,

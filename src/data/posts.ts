@@ -22,7 +22,7 @@ export const posts: Post[] = [
       alt: "A geometric modern building in soft light against a pale sky",
     },
     seoDescription:
-      "Why quieter interfaces earn more trust, and how to design for attention without shouting — an essay on calm digital product design by Elias Caelum.",
+      "Why quieter interfaces earn more trust, and how to design for attention without shouting — an essay on calm digital product design by Zaid Ali.",
     content: [
       {
         type: "paragraph",
@@ -106,7 +106,7 @@ export const posts: Post[] = [
       alt: "Abstract cobalt and lime light reflecting across dark glass and brushed metal",
     },
     seoDescription:
-      "What design engineering actually is, why the role is more than design plus code, and how it changes the quality of digital products. By Elias Caelum.",
+      "What design engineering actually is, why the role is more than design plus code, and how it changes the quality of digital products. By Zaid Ali.",
     content: [
       {
         type: "paragraph",
@@ -190,7 +190,7 @@ export const posts: Post[] = [
       alt: "A winding road through a red rock landscape",
     },
     seoDescription:
-      "A practical guide to purposeful interface motion — timing, easing, accessibility and restraint. Written by design engineer Elias Caelum.",
+      "A practical guide to purposeful interface motion — timing, easing, accessibility and restraint. Written by design engineer Zaid Ali.",
     content: [
       {
         type: "paragraph",
@@ -269,7 +269,7 @@ export const posts: Post[] = [
       alt: "A hand holding a small stack of books against a warm white wall",
     },
     seoDescription:
-      "How to build a typographic system for digital products — scale, measure, pairing and the details that make type hold up under pressure. By Elias Caelum.",
+      "How to build a typographic system for digital products — scale, measure, pairing and the details that make type hold up under pressure. By Zaid Ali.",
     content: [
       {
         type: "paragraph",
@@ -349,7 +349,7 @@ export const posts: Post[] = [
       alt: "A bright, open studio with floor-to-ceiling windows and a long table",
     },
     seoDescription:
-      "Design systems should serve the teams who use them. A practical essay on governance, adoption and building a system people trust. By Elias Caelum.",
+      "Design systems should serve the teams who use them. A practical essay on governance, adoption and building a system people trust. By Zaid Ali.",
     content: [
       {
         type: "paragraph",
@@ -428,7 +428,7 @@ export const posts: Post[] = [
       alt: "Two people reviewing work together on a laptop",
     },
     seoDescription:
-      "How to approach a design portfolio like a product: audience, positioning, information architecture and proof. An essay by Elias Caelum.",
+      "How to approach a design portfolio like a product: audience, positioning, information architecture and proof. An essay by Zaid Ali.",
     content: [
       {
         type: "paragraph",

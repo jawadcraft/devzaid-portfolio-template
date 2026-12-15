@@ -33,10 +33,10 @@ export async function generateMetadata({
 
   return {
     title: `${resolved} notes`,
-    description: `Essays and notes about ${resolved.toLowerCase()} by design engineer Elias Caelum.`,
+    description: `Essays and notes about ${resolved.toLowerCase()} by design engineer Zaid Ali.`,
     alternates: { canonical: `/blog/category/${resolved.toLowerCase()}` },
     openGraph: {
-      title: `${resolved} notes — Elias Caelum`,
+      title: `${resolved} notes — Zaid Ali`,
       description: `Essays and notes about ${resolved.toLowerCase()}.`,
       url: `/blog/category/${resolved.toLowerCase()}`,
       images: [ogImage],
@@ -71,7 +71,7 @@ export default async function BlogCategoryPage({ params }: CategoryPageProps) {
         meta={[
           { label: "Category", value: resolved },
           { label: "Essays", value: String(categoryPosts.length) },
-          { label: "Writer", value: "Elias Caelum" },
+          { label: "Writer", value: "Zaid Ali" },
           { label: "Archive", value: `${posts.length} notes total` },
         ]}
       />

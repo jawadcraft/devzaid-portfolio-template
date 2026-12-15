@@ -16,17 +16,17 @@ export type SearchItem = {
 const staticPages: SearchItem[] = [
   {
     title: "Home",
-    description: "Independent design engineer in Lisbon — selected work and services.",
+    description: "Independent design engineer in Lahore — selected work and services.",
     category: "Page",
     href: "/",
-    keywords: "elias caelum portfolio design engineer",
+    keywords: "zaid devzaid portfolio design engineer",
   },
   {
     title: "About",
     description: "The story, values and working philosophy behind the practice.",
     category: "Page",
     href: "/about",
-    keywords: "bio story mission values lisbon",
+    keywords: "bio story mission values lahore",
   },
   {
     title: "Work",
@@ -51,7 +51,7 @@ const staticPages: SearchItem[] = [
   },
   {
     title: "Experience",
-    description: "A decade of product design and engineering, from Lisbon to Berlin.",
+    description: "A decade of product design and engineering, from Lahore to Karachi.",
     category: "Page",
     href: "/experience",
     keywords: "career work history timeline cv",
@@ -95,7 +95,7 @@ const staticPages: SearchItem[] = [
   },
   {
     title: "Contact",
-    description: "Start a project conversation with Elias.",
+    description: "Start a project conversation with Zaid.",
     category: "Page",
     href: "/contact",
     keywords: "email enquiry hire availability",
@@ -121,7 +121,7 @@ const navPages: SearchItem[] = [
   )
   .map((link) => ({
     title: link.label,
-    description: link.description ?? `A page from the Caelum studio.`,
+    description: link.description ?? `A page from the Devzaid studio.`,
     category: "Page" as const,
     href: link.href,
   }));

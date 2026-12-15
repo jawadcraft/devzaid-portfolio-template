@@ -76,7 +76,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
     dateCreated: project.year,
     creator: {
       "@type": "Person",
-      name: "Elias Caelum",
+      name: "Zaid Ali",
       url: absoluteUrl("/"),
     },
     image: absoluteUrl(project.cover.src),

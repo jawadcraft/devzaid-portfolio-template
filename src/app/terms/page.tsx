@@ -4,7 +4,7 @@ import { LegalPage, type LegalSection } from "@/components/legal/legal-page";
 export const metadata: Metadata = {
   title: "Terms of use",
   description:
-    "Terms governing the use of eliascaelum.com, the studio’s intellectual property, enquiries, downloads and limitations of liability.",
+    "Terms governing the use of devzaid.jawadiftikhar.com, the studio’s intellectual property, enquiries, downloads and limitations of liability.",
   alternates: { canonical: "/terms" },
   robots: { index: true, follow: true },
 };
@@ -14,7 +14,7 @@ const sections: LegalSection[] = [
     id: "agreement",
     title: "Agreement to these terms",
     paragraphs: [
-      "These terms govern your use of eliascaelum.com and any content, features or downloads made available through it. By using the site, you agree to these terms. If you do not agree, please stop using the website.",
+      "These terms govern your use of devzaid.jawadiftikhar.com and any content, features or downloads made available through it. By using the site, you agree to these terms. If you do not agree, please stop using the website.",
     ],
   },
   {
@@ -29,7 +29,7 @@ const sections: LegalSection[] = [
     id: "intellectual-property",
     title: "Intellectual property",
     paragraphs: [
-      "Unless stated otherwise, all content on this website — including text, design, illustrations, graphics, code, layout and the Caelum identity — is owned by Elias Caelum and protected by copyright and other intellectual property laws.",
+      "Unless stated otherwise, all content on this website — including text, design, illustrations, graphics, code, layout and the Devzaid identity — is owned by Zaid Ali and protected by copyright and other intellectual property laws.",
       "You may share links to the site and quote short excerpts with clear attribution and a link back. You may not reproduce substantial parts of the site, use the content for commercial training, or present it as your own without written permission.",
     ],
   },
@@ -37,7 +37,7 @@ const sections: LegalSection[] = [
     id: "portfolio",
     title: "Portfolio and case studies",
     paragraphs: [
-      "Case studies describe work carried out by Elias Caelum, independently or as part of a team. Client names, briefs, results and visuals are used with permission where required. Where a project is confidential, identifying details may be changed.",
+      "Case studies describe work carried out by Zaid Ali, independently or as part of a team. Client names, briefs, results and visuals are used with permission where required. Where a project is confidential, identifying details may be changed.",
       "Nothing in a case study should be taken as a guarantee that similar results will be achieved for another project. Each engagement depends on its own context, team and constraints.",
     ],
   },
@@ -76,7 +76,7 @@ const sections: LegalSection[] = [
     id: "liability",
     title: "Limitation of liability",
     paragraphs: [
-      "To the fullest extent permitted by law, Elias Caelum will not be liable for indirect, incidental or consequential loss arising from the use of this website, including loss of data, profit or business opportunity.",
+      "To the fullest extent permitted by law, Zaid Ali will not be liable for indirect, incidental or consequential loss arising from the use of this website, including loss of data, profit or business opportunity.",
       "Nothing in these terms limits liability that cannot lawfully be limited, including for fraud, wilful misconduct or death and personal injury.",
     ],
   },
@@ -91,7 +91,7 @@ const sections: LegalSection[] = [
     id: "governing-law",
     title: "Governing law",
     paragraphs: [
-      "These terms are governed by the laws of Portugal. Any dispute arising from the use of this website is subject to the non-exclusive jurisdiction of the courts of Lisbon, without prejudice to mandatory consumer protections.",
+      "These terms are governed by the laws of Pakistan. Any dispute arising from the use of this website is subject to the non-exclusive jurisdiction of the courts of Lahore, without prejudice to mandatory consumer protections.",
     ],
   },
   {
@@ -99,7 +99,7 @@ const sections: LegalSection[] = [
     title: "Changes and contact",
     paragraphs: [
       "I may update these terms from time to time. The last updated date at the top of the page indicates when they were last reviewed. Continued use of the site after changes means you accept the revised terms.",
-      "Questions about these terms can be sent to hello@eliascaelum.com.",
+      "Questions about these terms can be sent to hello@devzaid.com.",
     ],
   },
 ];
@@ -114,7 +114,7 @@ export default function TermsPage() {
           <br /> no <em className="italic">fine print.</em>
         </>
       }
-      intro="The practical rules for using this website, respecting the work and understanding what happens when you get in touch. Written in plain language, governed by Portuguese law."
+      intro="The practical rules for using this website, respecting the work and understanding what happens when you get in touch. Written in plain language, governed by Pakistani law."
       breadcrumb={[{ label: "Terms" }]}
       sections={sections}
     />

@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "The capabilities behind the work: product strategy, interaction design, design systems, React and Next.js engineering, typography, motion and accessibility.",
   alternates: { canonical: "/skills" },
   openGraph: {
-    title: "Skills & expertise — Elias Caelum",
+    title: "Skills & expertise — Zaid Ali",
     description:
       "A broad toolkit with a narrow focus: product design, design engineering and brand systems.",
     url: "/skills",

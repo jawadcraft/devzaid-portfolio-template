@@ -463,7 +463,7 @@ export function SearchOverlay({ onClose }: { onClose: () => void }) {
                         Index / {activeItem?.category ?? "Search"}
                       </p>
                       <p className="mt-2 font-display text-2xl leading-none tracking-[-0.04em]">
-                        {activeItem?.category ?? "Caelum Studio"}
+                        {activeItem?.category ?? "Devzaid Studio"}
                       </p>
                     </div>
                   </div>

@@ -12,10 +12,10 @@ import { ogImage } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Journal",
   description:
-    "Essays and notes on design, engineering and craft by Elias Caelum — quieter interfaces, design engineering, typography, motion and the work behind the work.",
+    "Essays and notes on design, engineering and craft by Zaid Ali — quieter interfaces, design engineering, typography, motion and the work behind the work.",
   alternates: { canonical: "/blog" },
   openGraph: {
-    title: "Journal — Elias Caelum",
+    title: "Journal — Zaid Ali",
     description:
       "Notes on design, engineering and making things well. Written occasionally, edited properly.",
     url: "/blog",
@@ -42,7 +42,7 @@ export default function BlogPage() {
           { label: "Essays", value: "6 published" },
           { label: "Topics", value: "Design, engineering, craft" },
           { label: "Cadence", value: "When there is something to say" },
-          { label: "Written by", value: "Elias Caelum" },
+          { label: "Written by", value: "Zaid Ali" },
         ]}
       />
 

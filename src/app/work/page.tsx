@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     "A portfolio of case studies across product design, brand identity, web and mobile — including Meridian, Terra, Motive, Forma, Aster and Nocturne.",
   alternates: { canonical: "/work" },
   openGraph: {
-    title: "Selected work — Elias Caelum",
+    title: "Selected work — Zaid Ali",
     description:
       "Six considered case studies across product, brand, web and mobile. Strategy, design and production code.",
     url: "/work",

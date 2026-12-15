@@ -74,7 +74,7 @@ export const faqs: Faq[] = [
     keywords:
       "payment payments deposit instalments installments invoice billing schedule pricing",
     answer:
-      "Projects are typically split into three payments: a deposit to reserve the slot, a payment at the midpoint and the balance before launch. For longer engagements I’m happy to agree a monthly schedule. Discovery sprints are paid in full upfront. Invoices are in euros and payable within 14 days.",
+      "Projects are typically split into three payments: a deposit to reserve the slot, a payment at the midpoint and the balance before launch. For longer engagements I’m happy to agree a monthly schedule. Discovery sprints are paid in full upfront. Invoices are in Pakistani rupees (PKR) and payable within 14 days.",
   },
   {
     id: "discovery",
@@ -109,7 +109,7 @@ export const faqs: Faq[] = [
     category: "Working together",
     question: "Do you work with clients in other time zones?",
     answer:
-      "Regularly. I’m based in Lisbon (WET/WEST) and work comfortably with teams across Europe and North America. I keep a four-hour overlap with US East Coast and most of the working day with UK and Central Europe. Async communication is documented and deliberate, so time zones don’t become a tax on progress.",
+      "Regularly. I’m based in Lahore (PKT, UTC+5) and work comfortably with teams across Pakistan and beyond. I keep a four-hour overlap with US East Coast and most of the working day with the UK and the Gulf. Async communication is documented and deliberate, so time zones don’t become a tax on progress.",
   },
   {
     id: "enquiry",

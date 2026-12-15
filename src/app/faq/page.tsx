@@ -12,10 +12,10 @@ import { ogImage } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "FAQ",
   description:
-    "Answers about working with Elias Caelum: availability, process, timelines, investment, deliverables, ownership and ongoing support.",
+    "Answers about working with Zaid Ali: availability, process, timelines, investment, deliverables, ownership and ongoing support.",
   alternates: { canonical: "/faq" },
   openGraph: {
-    title: "FAQ — Elias Caelum",
+    title: "FAQ — Zaid Ali",
     description:
       "Practical answers about process, timelines, investment and working together.",
     url: "/faq",

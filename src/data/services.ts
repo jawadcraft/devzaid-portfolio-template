@@ -83,7 +83,7 @@ export const services: Service[] = [
     ],
     relatedCategories: ["Product", "Mobile", "Design Systems"],
     seoDescription:
-      "End-to-end product design for ambitious teams — strategy, UX, interface design and design systems by independent design engineer Elias Caelum.",
+      "End-to-end product design for ambitious teams — strategy, UX, interface design and design systems by independent design engineer Zaid Ali.",
   },
   {
     slug: "design-engineering",
@@ -167,7 +167,7 @@ export const services: Service[] = [
     ],
     relatedCategories: ["Web", "Product", "Design Systems"],
     seoDescription:
-      "Design engineering by Elias Caelum — production-grade Next.js front-end, design systems, motion and accessibility built by the designer.",
+      "Design engineering by Zaid Ali — production-grade Next.js front-end, design systems, motion and accessibility built by the designer.",
   },
   {
     slug: "brand-identity",
@@ -251,7 +251,7 @@ export const services: Service[] = [
     ],
     relatedCategories: ["Brand", "Web"],
     seoDescription:
-      "Brand strategy, visual identity and guidelines for independent businesses and ambitious teams, by designer Elias Caelum.",
+      "Brand strategy, visual identity and guidelines for independent businesses and ambitious teams, by designer Zaid Ali.",
   },
   {
     slug: "creative-development",
@@ -335,7 +335,7 @@ export const services: Service[] = [
     ],
     relatedCategories: ["Web", "Brand", "Product"],
     seoDescription:
-      "Creative development and interactive web experiences — art direction, motion and WebGL built with restraint by Elias Caelum.",
+      "Creative development and interactive web experiences — art direction, motion and WebGL built with restraint by Zaid Ali.",
   },
 ];
 

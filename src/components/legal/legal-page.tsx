@@ -33,9 +33,9 @@ export function LegalPage({
         breadcrumb={breadcrumb}
         meta={[
           { label: "Last updated", value: siteConfig.legal.lastUpdated },
-          { label: "Applies to", value: "eliascaelum.com" },
+          { label: "Applies to", value: "devzaid.jawadiftikhar.com" },
           { label: "Contact", value: siteConfig.email },
-          { label: "Jurisdiction", value: "Portugal / EU" },
+          { label: "Jurisdiction", value: "Pakistan / EU" },
         ]}
       />
 
@@ -123,7 +123,7 @@ export function LegalPage({
                   href="/contact"
                   className="text-[0.78rem] underline decoration-line underline-offset-4 transition-colors hover:text-accent"
                 >
-                  Contact Elias
+                  Contact Zaid
                 </Link>
               </div>
             </div>

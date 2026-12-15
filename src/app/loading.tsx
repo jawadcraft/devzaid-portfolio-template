@@ -10,7 +10,7 @@ export default function Loading() {
         <span className="h-1.5 w-1.5 rounded-full bg-accent" />
       </span>
       <p className="font-mono text-[0.58rem] uppercase tracking-[0.18em] text-muted">
-        Caelum · loading
+        Devzaid · loading
       </p>
       <span className="sr-only">Loading page</span>
     </div>

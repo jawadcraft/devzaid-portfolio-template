@@ -8,7 +8,7 @@ export function ResumeActions() {
   return (
     <div className="no-print flex flex-wrap items-center gap-2.5">
       <a
-        href={withBasePath("/resume/elias-caelum-resume.pdf")}
+        href={withBasePath("/resume/zaid-ali-resume.pdf")}
         download
         onClick={() => {
           toast.success("Download started", {

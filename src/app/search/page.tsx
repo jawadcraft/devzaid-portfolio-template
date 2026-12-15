@@ -4,7 +4,7 @@ import { SearchPageClient } from "@/components/search/search-page";
 export const metadata: Metadata = {
   title: "Search",
   description:
-    "Search the complete Caelum Studio archive — projects, services, journal notes and practical answers.",
+    "Search the complete Devzaid Studio archive — projects, services, journal notes and practical answers.",
   alternates: { canonical: "/search" },
   robots: { index: false, follow: true },
 };

@@ -23,7 +23,7 @@ export function SiteFooter() {
             "Product design",
             "Design engineering",
             "Brand systems",
-            "Lisbon / worldwide",
+            "Lahore / worldwide",
             "Booking 2027",
           ].map((item) => (
             <MarqueeItem key={item} className="gap-5 px-5 md:gap-7 md:px-7">
@@ -39,7 +39,7 @@ export function SiteFooter() {
         <div className="mb-12 flex flex-wrap items-center justify-between gap-4 border-b border-white/12 pb-5">
           <Logo light />
           <span className="font-mono text-[0.55rem] uppercase tracking-[0.12em] text-white/55">
-            Independent design engineer / Lisbon
+            Independent design engineer / Lahore
           </span>
         </div>
 
@@ -55,7 +55,7 @@ export function SiteFooter() {
               hello@
               <br />
               <span className="text-lime transition-colors group-hover:text-[#f2f3ed]">
-                eliascaelum.com
+                devzaid.jawadiftikhar.com
               </span>
               <ArrowUpRight
                 className="ml-2 inline h-[0.55em] w-[0.55em] text-lime transition-transform duration-500 group-hover:-translate-y-2 group-hover:translate-x-2"
@@ -108,13 +108,13 @@ export function SiteFooter() {
                   <p className="font-mono text-[0.55rem] uppercase tracking-[0.12em] text-white/80">
                     Based in
                   </p>
-                  <p className="mt-2 text-sm">Lisbon, Portugal</p>
+                  <p className="mt-2 text-sm">Lahore, Pakistan</p>
                 </div>
                 <div>
                   <p className="font-mono text-[0.55rem] uppercase tracking-[0.12em] text-white/80">
                     Coordinates
                   </p>
-                  <p className="mt-2 text-sm">38.7223° N, 9.1393° W</p>
+                  <p className="mt-2 text-sm">31.5204° N, 74.3587° E</p>
                 </div>
               </div>
               <div
@@ -194,7 +194,7 @@ export function SiteFooter() {
 
         <div className="mt-9 flex flex-col gap-4 border-t border-white/12 pt-5 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-mono text-[0.55rem] uppercase tracking-[0.08em] text-white/55">
-            © {new Date().getFullYear()} Elias Caelum · Design engineer
+            © {new Date().getFullYear()} Zaid Ali · Design engineer
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <Link

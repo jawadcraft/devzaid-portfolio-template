@@ -26,10 +26,10 @@ export const contactSchema = z.object({
   ]),
   budget: z.enum([
     "Not sure yet",
-    "Under €10,000",
-    "€10,000–€20,000",
-    "€20,000–€40,000",
-    "€40,000+",
+    "Under PKR 250,000",
+    "PKR 250,000–500,000",
+    "PKR 500,000–1,000,000",
+    "PKR 1,000,000+",
   ]),
   timeline: z
     .string()

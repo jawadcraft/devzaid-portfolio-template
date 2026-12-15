@@ -13,10 +13,10 @@ import { ogImage } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Start a project conversation with Elias Caelum — independent design engineer in Lisbon. Product design, design engineering, brand and creative development.",
+    "Start a project conversation with Zaid Ali — independent design engineer in Lahore. Product design, design engineering, brand and creative development.",
   alternates: { canonical: "/contact" },
   openGraph: {
-    title: "Contact — Elias Caelum",
+    title: "Contact — Zaid Ali",
     description:
       "Tell me what you’re making. I reply to every genuine enquiry within two working days.",
     url: "/contact",
@@ -58,7 +58,7 @@ export default function ContactPage() {
         breadcrumb={[{ label: "Contact" }]}
         meta={[
           { label: "Email", value: siteConfig.email },
-          { label: "Based in", value: "Lisbon, Portugal" },
+          { label: "Based in", value: "Lahore, Pakistan" },
           { label: "Response", value: "Within 2 working days" },
           { label: "Availability", value: "Booking from Feb 2027" },
         ]}

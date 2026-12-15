@@ -32,7 +32,7 @@ export async function generateMetadata({
     description: service.seoDescription,
     alternates: { canonical: `/services/${service.slug}` },
     openGraph: {
-      title: `${service.title} — Elias Caelum`,
+      title: `${service.title} — Zaid Ali`,
       description: service.seoDescription,
       url: `/services/${service.slug}`,
       type: "website",
@@ -67,7 +67,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
     url: absoluteUrl(`/services/${service.slug}`),
     provider: {
       "@type": "Person",
-      name: "Elias Caelum",
+      name: "Zaid Ali",
       url: absoluteUrl("/"),
     },
     areaServed: "Worldwide",

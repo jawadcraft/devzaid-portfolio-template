@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 import { startStaticServer } from "./lib/static-server.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "/caelum-portfolio").replace(
+const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "/devzaid-portfolio-template").replace(
   /\/$/,
   "",
 );

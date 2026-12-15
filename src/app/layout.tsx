@@ -43,18 +43,18 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default: siteConfig.title,
-    template: "%s — Elias Caelum",
+    template: "%s — Zaid Ali",
   },
   description: siteConfig.description,
-  applicationName: "Elias Caelum",
-  authors: [{ name: "Elias Caelum", url: siteConfig.url }],
-  creator: "Elias Caelum",
-  publisher: "Elias Caelum",
+  applicationName: "Zaid Ali",
+  authors: [{ name: "Zaid Ali", url: siteConfig.url }],
+  creator: "Zaid Ali",
+  publisher: "Zaid Ali",
   keywords: [
     "design engineer",
     "product designer",
     "creative developer",
-    "freelance designer Lisbon",
+    "freelance designer Lahore",
     "Next.js developer",
     "portfolio",
     "brand design",
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_GB",
     url: siteConfig.url,
-    siteName: "Elias Caelum",
+    siteName: "Zaid Ali",
     title: siteConfig.title,
     description: siteConfig.description,
     images: [
@@ -82,7 +82,7 @@ export const metadata: Metadata = {
         url: "/images/og.png",
         width: 1200,
         height: 630,
-        alt: "Elias Caelum — Design Engineer, Lisbon",
+        alt: "Zaid Ali — Design Engineer, Lahore",
       },
     ],
   },
@@ -91,7 +91,7 @@ export const metadata: Metadata = {
     title: siteConfig.title,
     description: siteConfig.description,
     images: ["/images/og.png"],
-    creator: "@eliascaelum",
+    creator: "@devzaid",
   },
   icons: {
     icon: [
@@ -163,7 +163,7 @@ const personSchema = {
     {
       "@type": "ProfessionalService",
       "@id": absoluteUrl("/#studio"),
-      name: "Caelum Studio",
+      name: "Devzaid Studio",
       description:
         "Independent design practice offering product design, design engineering, brand identity and creative development.",
       url: siteConfig.url,
@@ -191,7 +191,7 @@ export default function RootLayout({
       <body id="top">
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var stored=localStorage.getItem("caelum-theme");var dark=stored?stored==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;if(dark)document.documentElement.classList.add("dark");}catch(e){}})();`,
+            __html: `(function(){try{var stored=localStorage.getItem("devzaid-theme");var dark=stored?stored==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;if(dark)document.documentElement.classList.add("dark");}catch(e){}})();`,
           }}
         />
         <noscript>

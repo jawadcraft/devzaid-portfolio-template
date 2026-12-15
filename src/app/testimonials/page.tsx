@@ -11,9 +11,9 @@ export const metadata: Metadata = {
     "Words from the founders, product leaders and collaborators behind Meridian, Terra, Motive, Forma, Aster and Nocturne.",
   alternates: { canonical: "/testimonials" },
   openGraph: {
-    title: "Testimonials — Elias Caelum",
+    title: "Testimonials — Zaid Ali",
     description:
-      "What it’s like to work with Elias Caelum, in the words of the people who have.",
+      "What it’s like to work with Zaid Ali, in the words of the people who have.",
     url: "/testimonials",
     images: [ogImage],
   },
