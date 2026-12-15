@@ -14,7 +14,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const repoSlug =
   process.env.GITHUB_REPOSITORY?.split("/").pop() ?? "devzaid-portfolio-template";
 const owner =
-  process.env.GITHUB_REPOSITORY_OWNER ?? "jawadiftikhar-dev";
+  process.env.GITHUB_REPOSITORY_OWNER ?? "jawadcraft";
 const customDomain = (process.env.CUSTOM_DOMAIN ?? "")
   .trim()
   .replace(/^https?:\/\//, "")

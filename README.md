@@ -5,9 +5,9 @@ A premium, editorial portfolio website template for designers and developers, bu
 > **Free portfolio website template:** clone it, download the ZIP, replace the sample content and publish your own portfolio. The README, central data files and content checklist are designed to make that straightforward.
 
 **Live demo:** [devzaid.jawadiftikhar.com](https://devzaid.jawadiftikhar.com/)  
-**Pages URL:** [jawadiftikhar-dev.github.io/devzaid-portfolio-template](https://jawadiftikhar-dev.github.io/devzaid-portfolio-template/)  
-**Download:** [github.com/jawadiftikhar-dev/devzaid-portfolio-template/archive/refs/heads/main.zip](https://github.com/jawadiftikhar-dev/devzaid-portfolio-template/archive/refs/heads/main.zip)  
-**Repository:** [github.com/jawadiftikhar-dev/devzaid-portfolio-template](https://github.com/jawadiftikhar-dev/devzaid-portfolio-template)  
+**Pages URL:** [jawadcraft.github.io/devzaid-portfolio-template](https://jawadcraft.github.io/devzaid-portfolio-template/)  
+**Download:** [github.com/jawadcraft/devzaid-portfolio-template/archive/refs/heads/main.zip](https://github.com/jawadcraft/devzaid-portfolio-template/archive/refs/heads/main.zip)  
+**Repository:** [github.com/jawadcraft/devzaid-portfolio-template](https://github.com/jawadcraft/devzaid-portfolio-template)  
 **Built by:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
 
 ## Want it customized — or a full website built?
@@ -135,7 +135,7 @@ This project is prepared for `devzaid.jawadiftikhar.com`. Add these records at t
 
 | Type | Name / host | Value / target | Proxy | TTL |
 | --- | --- | --- | --- | --- |
-| `CNAME` | `devzaid-portfolio-template` | `jawadiftikhar-dev.github.io` | **DNS only** (grey cloud) | Auto / 3600 |
+| `CNAME` | `devzaid` | `jawadcraft.github.io` | **DNS only** (grey cloud) | Auto / 3600 |
 
 Do not add an `A` or `AAAA` record for this subdomain, and do not enable the Cloudflare orange-cloud proxy — GitHub Pages needs to validate the CNAME and issue its own TLS certificate.
 
@@ -151,7 +151,7 @@ Verify the record before switching:
 nslookup devzaid.jawadiftikhar.com
 ```
 
-It should resolve to GitHub Pages (`jawadiftikhar-dev.github.io`). The switch is intentionally opt-in so the current `github.io/devzaid-portfolio-template` URL keeps working until DNS is ready.
+It should resolve to GitHub Pages (`jawadcraft.github.io`). The switch is intentionally opt-in so the current `github.io/devzaid-portfolio-template` URL keeps working until DNS is ready.
 
 ### Forms on GitHub Pages
 

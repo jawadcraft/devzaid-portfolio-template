@@ -101,7 +101,7 @@ const steps = [
     number: "01",
     title: "Download or clone",
     body: "Take the ZIP or clone the public repository. The sample content is fictional and clearly labelled, so you can replace it safely.",
-    code: "git clone https://github.com/jawadiftikhar-dev/devzaid-portfolio-template.git",
+    code: "git clone https://github.com/jawadcraft/devzaid-portfolio-template.git",
   },
   {
     number: "02",
