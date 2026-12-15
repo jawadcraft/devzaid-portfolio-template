@@ -169,7 +169,7 @@ export const siteConfig = {
     label: "Devzaid portfolio source",
     url: "https://github.com/jawadcraft/devzaid-portfolio-template",
     download:
-      "https://github.com/jawadcraft/devzaid-portfolio-template/archive/refs/heads/main.zip",
+      "https://github.com/jawadcraft/devzaid-portfolio-template",
   },
   credits: {
     label: "Built by Jawad Iftikhar",
