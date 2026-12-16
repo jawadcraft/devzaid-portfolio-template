@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadcraft/devzaid-portfolio-template/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadcraft/devzaid-portfolio-template).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/devzaid.html](https://docs.jawadiftikhar.com/docs/devzaid.html) - setup, customisation, deployment and connecting real data.
 
 A premium, editorial portfolio website template for designers and developers, built with Next.js App Router, TypeScript, Tailwind CSS and selective Framer Motion interactions. It is free to download and adapt under the MIT licence — and it is the same site you are looking at, not a stripped-back demo.
 

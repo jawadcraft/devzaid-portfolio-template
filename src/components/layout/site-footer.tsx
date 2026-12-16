@@ -261,6 +261,7 @@ export function SiteFooter() {
             >
               GitHub repository
             </a>
+                <a className="font-mono text-[0.55rem] uppercase tracking-[0.08em] text-white/60 transition-colors hover:text-lime" href="https://docs.jawadiftikhar.com/docs/devzaid.html">Documentation</a>
           </div>
         </div>
       </div>
