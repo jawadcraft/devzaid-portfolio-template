@@ -9,7 +9,7 @@ A premium, editorial portfolio website template for designers and developers, bu
 
 **Live demo:** [devzaid.jawadiftikhar.com](https://devzaid.jawadiftikhar.com/)  
 **Pages URL:** [jawadcraft.github.io/devzaid-portfolio-template](https://jawadcraft.github.io/devzaid-portfolio-template/)  
-**Download:** [github.com/jawadcraft/devzaid-portfolio-template/archive/refs/heads/main.zip](https://github.com/jawadcraft/devzaid-portfolio-template)  
+**Source:** [github.com/jawadcraft/devzaid-portfolio-template](https://github.com/jawadcraft/devzaid-portfolio-template)  
 **Repository:** [github.com/jawadcraft/devzaid-portfolio-template](https://github.com/jawadcraft/devzaid-portfolio-template)  
 **Built by:** [Jawad Iftikhar](https://www.jawadiftikhar.com)
 
